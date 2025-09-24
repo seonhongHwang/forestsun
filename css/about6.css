@@ -1,0 +1,441 @@
+@import url(reset.css);
+@import url(font.css);
+@import url(ani.css);
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f3eee5;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.goto-top {
+  /* 스크롤버튼 */
+  position: fixed;
+  right: 40px;
+  bottom: 30px;
+  font-size: 40px;
+}
+
+#wrap .logobg {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.join {
+  width: 200px;
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  top: 25px;
+  right: 80px;
+}
+
+.join a {
+  color: #303336;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.5s;
+}
+
+.join a:hover{
+  color: royalblue;
+  transform: translateY(-3px);
+  border-bottom: 1px solid navy;
+}
+
+#wrap h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 70px;
+  position: absolute;
+  object-fit: cover;
+  padding-top: 50px;
+  padding-bottom: 30px;
+}
+
+/* header_________________ */
+header {
+  font-family: "Sansita", sans-serif;
+  width: 100%;
+  height: 70px;
+  background-color: #184c38;
+}
+
+nav {
+  /* border: 1px solid red; */
+  width: 1200px;
+  height: inherit;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 메인 메뉴 */
+
+ul.gnb {
+  /* 메뉴 부모 */
+  width: inherit;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.gnb>.main {
+  /* 서브 메뉴 */
+  position: relative;
+}
+
+.gnb>.main>a {
+  /* 메인 메뉴 */
+  background-color: #303336;
+  position: relative;
+  height: 70px;
+  padding: 0 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  overflow: hidden;
+  transition: 0.5s;
+}
+
+/* 서브 메뉴 */
+.sub {
+  display: none;
+  position: absolute;
+  width: 100%;
+  top: 100%;
+  left: 0;
+  color: #fff;
+  background-color: rgba(27, 27, 27, 0.452);
+  z-index: 1000;
+}
+
+.sub li {
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.5s;
+}
+
+/* 비주얼 이미지 */
+.fadeShow {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+}
+
+.changeImg img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 400px;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: cover;
+}
+
+/* about4 */
+
+.title {
+  font-size: 25px;
+  width: 300px;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #123f2e;
+  border-radius: 10px;
+  color: #fff;
+  margin: auto;
+  margin-bottom: 80px;
+}
+
+h4 {
+  text-align: center;
+  font-size: 20px;
+  margin: 50px 0;
+}
+
+
+/* 선데이 브리즈 레스토랑 */
+.subbigbg1{position: relative;}
+
+.subbg{
+  display: flex;
+  /* position: absolute; */
+  margin-left: 15%;
+  margin-top: 80px;
+}
+
+.subimg img{
+  width: 550px;
+  height: 350px;
+}
+
+.textright1{
+  /* border: 1px solid #000; */
+  background: #fff;
+  width: 550px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.diningtxt{
+  text-align: center;
+  font-size: 25px;
+  font-weight: bold;
+  line-height: 130px;
+}
+
+.textright1 p{
+  line-height: 30px;
+  text-align: center;
+}
+
+.textright1 span{
+  display: inline-block;
+  color: red;
+  margin-top: 30px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* 일식 & 다이닝 이자카야 / 포레스트 카페 / 은하수 숲의밤 */
+.subbigbg2{
+  margin-top: 80px;
+  position: relative;
+}
+
+.subbg1{
+  display: flex;
+  /* position: absolute; */
+  margin-left: 25%;
+}
+
+.subimg img{
+  width: 550px;
+  height: 350px;
+}
+
+.textright2{
+  /* border: 1px solid #000; */
+  background: #fff;
+  width: 550px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.diningtxt{
+  text-align: center;
+  font-size: 25px;
+  font-weight: bold;
+  line-height: 130px;
+}
+
+.textright2 p{
+  line-height: 30px;
+  text-align: center;
+}
+
+.textright2 span{
+  display: inline-block;
+  color: red;
+  margin-top: 30px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* finish */
+.finish-box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.finish{
+  margin-top: 70px;
+  background-color: #081f16;
+  border-radius: 20px;
+  width: 1000px;
+  height: 100px;
+  position: relative;
+}
+
+.finish .love{
+  position: absolute;
+  top: 15px;
+  left: 0;
+  width: inherit;
+  text-align: center;
+  color: #fff;
+  font-size: 20px;
+}
+
+.finish .color{
+  position: absolute;
+  top: 20px;
+  left: 50px;
+  color: gold;
+}
+
+
+/* footer */
+address {
+  margin-top: 100px;
+  /* border: 1px solid #000; */
+  background-color: #184C38;
+  width: 100%;
+  height: 300px;
+  position: relative;
+}
+
+.logowhite img {
+  position: absolute;
+  top: 30px;
+  left: 50px;
+  width: 200px;
+  height: 100px;
+}
+
+address .footlink {
+  /* border: 1px solid #000; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+address .footlink a {
+  /* border: 1px solid #000; */
+  border-radius: 10px;
+  font-style: italic;
+  color: #000;
+  background-color: #eee;
+  font-size: 15px;
+  margin: 50px 50px;
+  padding: 15px 30px;
+}
+
+.foottxt_box {
+  /* border: 1px solid #000; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-size: 14px;
+  margin-top: -30px;
+}
+
+.foottxt {
+  line-height: 25px;
+}
+
+.foottxt2 {
+  margin-left: 150px;
+  line-height: 25px;
+}
+
+address .sns_logo {
+  position: absolute;
+  bottom: 20px;
+  top: 10%;
+  right: 5%;
+  display: flex;
+  flex-direction: column;
+}
+
+address .sns_logo a {
+  margin: 0 20px;
+}
+
+/* Family Site */
+.dropdown {
+  width: 200px;
+  position: relative;
+  background-color: lightgreen;
+  padding: 5px;
+  border: 1px solid #555;
+  cursor: pointer;
+  margin-left: 80%;
+  display: flex;
+  justify-content: center;
+  margin-top: -60px;
+  margin-right: 40px;
+}
+
+.sub-navi1 {
+  display: none;
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  line-height: 0px;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.15);
+  border: 1px solid #999;
+  border-bottom: none;
+}
+
+.sub-navi1 li {
+  padding: 20px 0;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-bottom: 1px solid #777;
+}
+
+.sub-navi1 li:hover {
+  background-color: #123f2e;
+  color: #fff;
+}
+
+.title1:after {
+  content: '\f107';
+  font-family: fontawesome;
+  position: absolute;
+  top: 0;
+  right: 0;
+  color: #000;
+  width: 30px;
+  height: 100%;
+  text-align: center;
+  line-height: 30px;
+}
+
+.title1.active:after {
+  transform: rotateX(180deg);
+}
+
+/* hover */
+.main .hovbtn:hover{
+  background: #F4F4F4;
+  color: #5C4B3D;
+}
+
+.sub li:hover{
+  background: #F4F4F4;
+  color: #5C4B3D;
+}

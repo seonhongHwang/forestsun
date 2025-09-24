@@ -1,0 +1,256 @@
+/* animation */
+/* 나뭇잎 애니메이션 컨테이너 */
+.leaves-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  pointer-events: none;
+  z-index: -1;
+  overflow: hidden;
+}
+
+/* 나뭇잎 기본 스타일 */
+.leaf {
+  position: absolute;
+  top: -50px;
+  width: 30px;
+  height: 30px;
+  background-image: url(../image/forestani1.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  animation: fall linear infinite;
+  opacity: 0.8;
+}
+
+/* 각 나뭇잎별 개별 설정 */
+.leaf:nth-child(1) {
+  left: 10%;
+  animation-duration: 8s;
+  animation-delay: 0s;
+  width: 20px;
+  height: 20px;
+}
+
+.leaf:nth-child(2) {
+  left: 20%;
+  animation-duration: 10s;
+  animation-delay: 1s;
+  width: 15px;
+  height: 15px;
+}
+
+.leaf:nth-child(3) {
+  left: 30%;
+  animation-duration: 12s;
+  animation-delay: 2s;
+  width: 25px;
+  height: 25px;
+}
+
+.leaf:nth-child(4) {
+  left: 40%;
+  animation-duration: 9s;
+  animation-delay: 0.5s;
+  width: 18px;
+  height: 18px;
+}
+
+.leaf:nth-child(5) {
+  left: 50%;
+  animation-duration: 11s;
+  animation-delay: 3s;
+  width: 22px;
+  height: 22px;
+}
+
+.leaf:nth-child(6) {
+  left: 60%;
+  animation-duration: 13s;
+  animation-delay: 1.5s;
+  width: 20px;
+  height: 20px;
+}
+
+.leaf:nth-child(7) {
+  left: 70%;
+  animation-duration: 7s;
+  animation-delay: 2.5s;
+  width: 16px;
+  height: 16px;
+}
+
+.leaf:nth-child(8) {
+  left: 80%;
+  animation-duration: 14s;
+  animation-delay: 0.8s;
+  width: 24px;
+  height: 24px;
+}
+
+.leaf:nth-child(9) {
+  left: 90%;
+  animation-duration: 10s;
+  animation-delay: 4s;
+  width: 19px;
+  height: 19px;
+}
+
+.leaf:nth-child(10) {
+  left: 15%;
+  animation-duration: 15s;
+  animation-delay: 3.5s;
+  width: 21px;
+  height: 21px;
+}
+
+.leaf:nth-child(11) {
+  left: 35%;
+  animation-duration: 6s;
+  animation-delay: 1.2s;
+  width: 17px;
+  height: 17px;
+}
+
+.leaf:nth-child(12) {
+  left: 55%;
+  animation-duration: 16s;
+  animation-delay: 2.8s;
+  width: 23px;
+  height: 23px;
+}
+
+/* 나뭇잎 떨어지는 애니메이션 */
+@keyframes fall {
+  0% {
+    transform: translateY(-100px) rotate(0deg);
+    opacity: 1;
+  }
+  15% {
+    transform: translateY(0px) rotate(45deg);
+  }
+  30% {
+    transform: translateY(200px) rotate(90deg) translateX(20px);
+  }
+  45% {
+    transform: translateY(400px) rotate(135deg) translateX(-10px);
+  }
+  60% {
+    transform: translateY(600px) rotate(180deg) translateX(30px);
+  }
+  75% {
+    transform: translateY(800px) rotate(225deg) translateX(-20px);
+  }
+  90% {
+    transform: translateY(1000px) rotate(270deg) translateX(15px);
+  }
+  100% {
+    transform: translateY(calc(100vh + 100px)) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .leaf {
+    width: 15px !important;
+    height: 15px !important;
+  }
+
+  .leaf:nth-child(3) {
+    width: 18px !important;
+    height: 18px !important;
+  }
+
+  .leaf:nth-child(5) {
+    width: 17px !important;
+    height: 17px !important;
+  }
+
+  .leaf:nth-child(8) {
+    width: 19px !important;
+    height: 19px !important;
+  }
+}
+
+/* scroll ani */
+
+@keyframes arrow-scroll {
+  0% {
+    bottom: 20px;
+  }
+  50% {
+    bottom: 40px;
+  }
+  100% {
+    bottom: 20px;
+  }
+}
+
+/* img scale */
+.ani.scale_Img img {
+  opacity: 0;
+  transform: scale(1.2);
+}
+.ani.scale_Img.moving img {
+  opacity: 1;
+  transform: scale(1);
+  transition: 1s ease-in-out;
+}
+
+/* y축 이동 */
+.ani.y_Bottom {
+  opacity: 0;
+  transform: translateY(40px);
+}
+.ani.y_Bottom.moving {
+  opacity: 1;
+  transform: translateY(0px);
+  transition: 1s;
+}
+
+/* x축이동 */
+/* left */
+.ani.x_Left{
+  opacity: 0;
+	transform: translateX(-40px);
+}
+.ani.x_Left.moving{
+  opacity: 1;
+	transform: translateX(0);
+  transition: 1s;
+}
+
+/* right */
+.ani.x_Right{
+  opacity: 0;
+	transform: translateX(40px);
+}
+.ani.x_Right.moving{
+  opacity: 1;
+	transform: translateX(0);
+  transition: 1s;
+}
+
+.ani.delay02.y_Bottom.moving {
+  transition-delay: 0.2s;
+}
+.ani.delay03.y_Bottom.moving {
+  transition-delay: 0.3s;
+}
+.ani.delay04.y_Bottom.moving {
+  transition-delay: 0.4s;
+}
+.ani.delay05.y_Bottom.moving {
+  transition-delay: 0.5s;
+}
+.ani.delay06.y_Bottom.moving {
+  transition-delay: 0.6s;
+}
+.ani.delay07.y_Bottom.moving {
+  transition-delay: 0.7s;
+}
+.ani.delay08.y_Bottom.moving {
+  transition-delay: 0.8s;
+}
