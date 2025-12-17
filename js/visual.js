@@ -84,6 +84,8 @@ var swiper = new Swiper(".mySwiper", {
     depth: 100,
     modifier: 1,
     slideShadows: true,},
+    loop: true,
+    looperSlides: 1,
   pagination: {
     el: ".swiper-pagination",
   },
